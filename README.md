@@ -1,5 +1,4 @@
-# Hull Tactical Market Prediction - Complete Program Documentation
-
+# Hull Tactical Market Prediction 
 ## Executive Summary
 
 This document provides comprehensive documentation for a machine learning solution designed to predict S&P 500 excess returns and challenge the Efficient Market Hypothesis. The solution combines ensemble learning, advanced feature engineering, and risk-aware allocation strategies to outperform buy-and-hold while maintaining volatility constraints.
